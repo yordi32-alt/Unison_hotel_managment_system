@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Create Account | LumaStay Hotel</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <nav class="navbar">
+
+           <a href="register.html" class="logo">
+    <img src="image/unison-logo.png" alt="Unison Hotel Logo">
+</a>
+
+            <ul class="nav-links" id="navLinks">
+
+                <li><a href="index.html" >Home</a></li>
+                <li><a href="rooms.html" >Rooms</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li> <a href="login.html" class="login-link">Login</a></li>
+            </ul>
+
+            <div class="nav-buttons">
+
+               
+                <a href="booking.html" class="nav-book-btn">
+                    Book a Stay
+                </a>
+
+            </div>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">
+                ☰
+            </button>
+
+        </nav>
+
+    </header>
+
+
+    <!-- REGISTRATION SECTION -->
+    <section class="register-section">
+
+        <!-- LEFT SIDE -->
+        <div class="register-image">
+
+            <div class="register-image-content">
+
+                <p class="section-label">BECOME PART OF LUMASTAY</p>
+
+                <h1>A Better Stay<br>Starts Here.</h1>
+
+                <p>
+                    Create your account and enjoy a more
+                    convenient way to manage your hotel experience.
+                </p>
+
+                <div class="register-benefits">
+
+                    <div>
+                        <span>✓</span>
+                        <p>Manage your reservations</p>
+                    </div>
+
+                    <div>
+                        <span>✓</span>
+                        <p>Keep your guest information together</p>
+                    </div>
+
+                    <div>
+                        <span>✓</span>
+                        <p>Enjoy a simpler booking experience</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- REGISTRATION FORM -->
+        <div class="register-form-area">
+
+            <div class="register-form-container">
+
+                <a href="index.html" class="register-logo">
+                    Uni<span>Son</span>
+                </a>
+
+                <p class="section-label">GUEST REGISTRATION</p>
+
+                <h2>Create Your Account</h2>
+
+                <p class="register-description">
+                    Enter your details to get started with LumaStay.
+                </p>
+
+
+                <form id="registerForm">
+
+                    <!-- FULL NAME -->
+                    <div class="form-group">
+
+                        <label for="registerName">Full Name</label>
+
+                        <input
+                            type="text"
+                            id="registerName"
+                            placeholder="Enter your full name"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- EMAIL -->
+                    <div class="form-group">
+
+                        <label for="registerEmail">Email Address</label>
+
+                        <input
+                            type="email"
+                            id="registerEmail"
+                            placeholder="example@email.com"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- PHONE -->
+                    <div class="form-group">
+
+                        <label for="registerPhone">Phone Number</label>
+
+                        <input
+                            type="tel"
+                            id="registerPhone"
+                            placeholder="Enter your phone number"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- PASSWORD -->
+                    <div class="form-group">
+
+                        <label for="registerPassword">Password</label>
+
+                        <div class="password-input-wrapper">
+
+                            <input
+                                type="password"
+                                id="registerPassword"
+                                placeholder="Create a password"
+                                minlength="8"
+                                required
+                            >
+
+                            <button
+                                type="button"
+                                class="show-password"
+                                id="toggleRegisterPassword"
+                            >
+                                Show
+                            </button>
+
+                        </div>
+
+                        <small class="register-hint">
+                            Use at least 8 characters.
+                        </small>
+
+                    </div>
+
+
+                    <!-- CONFIRM PASSWORD -->
+                    <div class="form-group">
+
+                        <label for="confirmPassword">Confirm Password</label>
+
+                        <div class="password-input-wrapper">
+
+                            <input
+                                type="password"
+                                id="confirmPassword"
+                                placeholder="Enter your password again"
+                                required
+                            >
+
+                            <button
+                                type="button"
+                                class="show-password"
+                                id="toggleConfirmPassword"
+                            >
+                                Show
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- TERMS -->
+                    <div class="register-terms">
+
+                        <label>
+
+                            <input type="checkbox" id="acceptTerms" required>
+
+                            <span>
+                                I agree to the terms and conditions.
+                            </span>
+
+                        </label>
+
+                    </div>
+
+
+                    <!-- SUBMIT -->
+                    <button type="submit" class="register-submit-btn">
+                        Create Account
+                    </button>
+
+
+                    <div id="registerMessage" class="register-message"></div>
+
+                </form>
+
+
+                <!-- LOGIN LINK -->
+                <p class="register-login-link">
+                    Already have an account?
+                    <a href="login.html">Sign In</a>
+                </p>
+
+
+                <a href="index.html" class="register-back-link">
+                    ← Back to Home
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <div class="footer-about">
+
+                <a href="index.html" class="footer-logo">
+                    Uni<span>Son</span>
+                </a>
+
+                <p>
+                    Experience comfort, elegance and exceptional
+                    hospitality at LumaStay Hotel.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <a href="index.html">Home</a>
+                <a href="rooms.html">Our Rooms</a>
+                <a href="services.html">Services</a>
+                <a href="about.html">About Us</a>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>Contact</h3>
+
+                <p>Email: info@lumastay.com</p>
+                <p>Phone: +251 900 000 000</p>
+                <p>Location: Ethiopia</p>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © <span id="currentYear"></span>
+                UniSon Hotel. All rights reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>

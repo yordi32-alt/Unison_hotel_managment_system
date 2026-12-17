@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login | LumaStay Hotel</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <nav class="navbar">
+
+            <a href="login.html" class="logo">
+    <img src="image/unison-logo.png" alt="Unison Hotel Logo">
+</a>
+
+           <ul class="nav-links" id="navLinks">
+
+                <li><a href="index.html" >Home</a></li>
+                <li><a href="rooms.html" class="active">Rooms</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li> <a href="login.html" class="login-link active">Login</a></li>
+            </ul>
+
+            <div class="nav-buttons">
+
+               
+                <a href="booking.html" class="nav-book-btn">
+                    Book a Stay
+                </a>
+
+            </div>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">
+                ☰
+            </button>
+
+        </nav>
+
+
+    </header>
+
+
+    <!-- LOGIN SECTION -->
+    <section class="login-section">
+
+        <!-- LEFT IMAGE -->
+        <div class="login-image">
+
+            <div class="login-image-overlay">
+
+                <p class="section-label">WELCOME BACK</p>
+
+                <h1>Your Comfort<br>Awaits You.</h1>
+
+                <p>
+                    Sign in to access your account and
+                    manage your hotel experience.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- LOGIN FORM -->
+        <div class="login-form-area">
+
+            <div class="login-form-container">
+
+                <a href="index.html" class="login-logo">
+                    Uni<span>Son</span>
+                </a>
+
+                <p class="section-label">GUEST ACCOUNT</p>
+
+                <h2>Welcome Back</h2>
+
+                <p class="login-description">
+                    Please enter your details to sign in.
+                </p>
+
+
+                <form id="loginForm">
+
+                    <!-- EMAIL -->
+                    <div class="form-group">
+
+                        <label for="loginEmail">Email Address</label>
+
+                        <input
+                            type="email"
+                            id="loginEmail"
+                            placeholder="Enter your email"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- PASSWORD -->
+                    <div class="form-group">
+
+                        <label for="loginPassword">Password</label>
+
+                        <div class="password-input-wrapper">
+
+                            <input
+                                type="password"
+                                id="loginPassword"
+                                placeholder="Enter your password"
+                                required
+                            >
+
+                            <button
+                                type="button"
+                                class="show-password"
+                                id="toggleLoginPassword"
+                            >
+                                Show
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- REMEMBER AND FORGOT -->
+                    <div class="login-options">
+
+                        <label class="remember-option">
+
+                            <input type="checkbox" id="rememberMe">
+
+                            <span>Remember me</span>
+
+                        </label>
+
+                        <a href="#" id="forgotPassword">
+                            Forgot password?
+                        </a>
+
+                    </div>
+
+
+                    <!-- SUBMIT -->
+                    <button type="submit" class="login-submit-btn">
+                        Sign In
+                    </button>
+
+
+                    <div id="loginMessage" class="login-message"></div>
+
+                </form>
+
+
+                <div class="login-divider">
+                    <span>OR</span>
+                </div>
+
+
+                <p class="register-link">
+                    Don't have an account?
+                    <a href="register.html">Create an account</a>
+                </p>
+
+
+                <a href="index.html" class="back-home-link">
+                    ← Back to Home
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <div class="footer-about">
+
+                <a href="index.html" class="footer-logo">
+                    Uni<span>Son</span>
+                </a>
+
+                <p>
+                    Experience comfort, elegance and exceptional
+                    hospitality at LumaStay Hotel.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <a href="index.html">Home</a>
+                <a href="rooms.html">Our Rooms</a>
+                <a href="services.html">Services</a>
+                <a href="about.html">About Us</a>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>Contact</h3>
+
+                <p>Email: info@lumastay.com</p>
+                <p>Phone: +251 900 000 000</p>
+                <p>Location: Ethiopia</p>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © <span id="currentYear"></span>
+                UniSon Hotel. All rights reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>

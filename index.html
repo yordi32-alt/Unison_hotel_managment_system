@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>UniSOn Hotel | Experience Comfort</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <script src="js/script.js" defer></script>
+    <style>
+      .hero{
+        background-image: url("image/p1jpg.jpg");
+      }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="header">
+
+        <nav class="navbar">
+
+           <a href="index.html" class="logo">
+    <img src="image/unison-logo.png" alt="Unison Hotel Logo">
+</a>
+
+            <ul class="nav-links" id="navLinks">
+
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="rooms.html">Rooms</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="login.html" class="login-link">Login</a>                </li>
+
+            </ul>
+
+            <div class="nav-buttons">
+
+                
+                <a href="booking.html" class="nav-book-btn">
+                    Book a Stay
+                </a>
+
+            </div>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">
+                ☰
+            </button>
+
+        </nav>
+
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <p class="hero-subtitle">
+                WELCOME TO UNISON HOTEL
+            </p>
+
+            <h1>
+                Feel like Home<br>
+                Every Time <span>You Stay!</span>
+            </h1>
+
+            <p class="hero-description">
+                Experience the perfect fusion of luxury and comfort. Relax
+                 in exquisite rooms and have incredible experiences.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="rooms.html" class="primary-btn">
+                    Explore Our Rooms →
+                </a>
+
+                <a href="about.html" class="secondary-btn">
+                    Discover More
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="hero-overlay"></div>
+
+    </section>
+
+
+    <!-- Booking Search Section -->
+    <section class="booking-search">
+
+        <form id="searchForm">
+
+            <div class="search-field">
+
+                <label for="checkIn">Check In</label>
+
+                <input type="date" id="checkIn" required>
+
+            </div>
+
+            <div class="search-field">
+
+                <label for="checkOut">Check Out</label>
+
+                <input type="date" id="checkOut" required>
+
+            </div>
+
+            <div class="search-field">
+
+                <label for="guests">Guests</label>
+
+                <select id="guests">
+
+                    <option value="1">1 Guest</option>
+                    <option value="2" selected>2 Guests</option>
+                    <option value="3">3 Guests</option>
+                    <option value="4">4 Guests</option>
+                    <option value="5">5+ Guests</option>
+
+                </select>
+
+            </div>
+
+            <button type="submit" class="search-btn">
+                Check Availability
+            </button>
+
+        </form>
+
+    </section>
+
+
+    <!-- Introduction Section -->
+    <section class="intro section-padding">
+
+        <div class="intro-image">
+
+            <img
+                src="image/hb.jpg"
+                alt="Elegant hotel bedroom">
+
+            <div class="experience-box">
+
+                <h3>10+</h3>
+
+                <p>Years of Hospitality</p>
+
+            </div>
+
+        </div>
+
+
+        <div class="intro-content">
+
+            <p class="section-subtitle">ABOUT UNISON</p>
+
+            <h2>
+                A Place Designed<br>
+                For Your Comfort.
+            </h2>
+
+            <p>
+                At UNISON, We think that the best experience of staying somewhere is not only a good room,
+                 but also some minor details which will create comfortable atmosphere for you.
+            </p>
+
+            <p>
+                It does not matter if your trip is a business one or leisure –
+                 we are ready to give you an unforgettable experience.
+            </p>
+
+            <a href="about.html" class="text-link">
+                Learn More About Us →
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Featured Rooms -->
+    <section class="rooms-section section-padding">
+
+        <div class="section-heading">
+
+            <div>
+                <p class="section-subtitle">OUR ACCOMMODATION</p>
+
+                <h2>Rooms Made For Relaxation</h2>
+            </div>
+
+            <a href="rooms.html" class="text-link">
+                View All Rooms →
+            </a>
+
+        </div>
+
+
+        <div class="room-container">
+
+
+            <!-- Room 1 -->
+            <div class="room-card">
+
+                <div class="room-image">
+
+                    <img
+                        src="image/deluxe room.jpg"
+                        alt="Deluxe room">
+
+                    <span class="room-label">POPULAR</span>
+
+                </div>
+
+                <div class="room-info">
+
+                    <h3>Deluxe Room</h3>
+
+                    <p>
+                        A comfortable and elegant space
+                        for a peaceful stay.
+                    </p>
+
+                    <div class="room-bottom">
+
+                        <span><strong>$85</strong> / night</span>
+
+                        <a href="room-details.html">View Details →</a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Room 2 -->
+            <div class="room-card">
+
+                <div class="room-image">
+
+                    <img
+                        src="image/lux.jpg"
+                        alt="Luxury suite">
+
+                </div>
+
+                <div class="room-info">
+
+                    <h3>Luxury Suite</h3>
+
+                    <p>
+                        Extra space, beautiful interiors,
+                        and premium comfort.
+                    </p>
+
+                    <div class="room-bottom">
+
+                        <span><strong>$150</strong> / night</span>
+
+                        <a href="room-details.html">View Details →</a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Room 3 -->
+            <div class="room-card">
+
+                <div class="room-image">
+
+                    <img
+                        src="image/standard.jpg"
+                        alt="Standard room">
+
+                </div>
+
+                <div class="room-info">
+
+                    <h3>Standard Room</h3>
+
+                    <p>
+                        Simple, welcoming, and thoughtfully
+                        designed for everyday comfort.
+                    </p>
+
+                    <div class="room-bottom">
+
+                        <span><strong>$60</strong> / night</span>
+
+                        <a href="room-details.html">View Details →</a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- Services Section -->
+    <section class="services-section section-padding">
+
+        <div class="section-heading center-heading">
+
+            <p class="section-subtitle">OUR SERVICES</p>
+
+            <h2>All You Need For A Perfect Stay</h2>
+
+            <p>
+               Services 
+               that make your stay comfortable and unforgettable.
+            </p>
+
+        </div>
+
+
+        <div class="services-container">
+
+            <div class="service-card">
+
+                <div class="service-icon">✦</div>
+
+                <h3>Room Service</h3>
+
+                <p>
+                    Comfort when and wherever you need it most.
+                </p>
+
+            </div>
+
+
+            <div class="service-card">
+
+                <div class="service-icon">♨</div>
+
+                <h3>Restaurant</h3>
+
+                <p>
+                   Experience delicious meals in a unique environment.
+                </p>
+
+            </div>
+
+
+            <div class="service-card">
+
+                <div class="service-icon">◈</div>
+
+                <h3>Swimming Pool</h3>
+
+                <p>
+                   Relax and enjoy in our swimming pool.
+                </p>
+
+            </div>
+
+
+            <div class="service-card">
+
+                <div class="service-icon">⌁</div>
+
+                <h3>Free Wi-Fi</h3>
+
+                <p>
+                   Connect with us through out your stay.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="services-link">
+
+            <a href="services.html" class="text-link">
+                Explore All Services →
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Call To Action -->
+    <section class="cta-section">
+
+        <div class="cta-content">
+
+            <p class="section-subtitle">YOUR NEXT GETAWAY AWAITS!</p>
+
+            <h2>
+                Make Your Next Stay<br>
+                Something Special.
+            </h2>
+
+            <p>
+                Choose your perfect room
+               and experience comfort like never before.
+            </p>
+
+            <a href="booking.html" class="primary-btn">
+                Reserve Your Room →
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <div class="footer-about">
+
+                <a href="index.html" class="footer-logo">
+                    uni<span>son.</span>
+                </a>
+
+                <p>
+                   A place where you can be
+                    relaxed and comfortable in everything we offer.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <a href="index.html">Home</a>
+                <a href="rooms.html">Our Rooms</a>
+                <a href="services.html">Services</a>
+                <a href="about.html">About Us</a>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>Support</h3>
+
+                <a href="contact.html">Contact Us</a>
+                <a href="booking.html">Reservations</a>
+                <a href="login.html">Login</a>
+
+            </div>
+
+
+            <div class="footer-contact">
+
+                <h3>Get In Touch</h3>
+
+                <p>Email: info@lumastay.com</p>
+
+                <p>Phone: +251 900 000 000</p>
+
+                <p>Location: Addis Ababa, Ethiopia</p>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 UNISON Hotel. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
+```

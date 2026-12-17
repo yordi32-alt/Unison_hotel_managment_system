@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | LumaStay Hotel</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <nav class="navbar">
+
+           <a href="contact.html" class="logo">
+    <img src="image/unison-logo.png" alt="Unison Hotel Logo">
+</a>
+
+            <ul class="nav-links" id="navLinks">
+
+                <li><a href="index.html" >Home</a></li>
+                <li><a href="rooms.html" >Rooms</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html " class="active">Contact</a></li>
+                <li><a href="login.html" class="login-link">Login</a></li>
+            </ul>
+
+            <div class="nav-buttons">
+
+                
+
+                <a href="booking.html" class="nav-book-btn">
+                    Book a Stay
+                </a>
+
+            </div>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">
+                ☰
+            </button>
+
+        </nav>
+
+    </header>
+
+
+    <!-- CONTACT HERO -->
+    <section class="contact-hero">
+
+        <div class="contact-hero-content">
+
+            <p class="section-label">WE WOULD LOVE TO HEAR FROM YOU</p>
+
+            <h1>Get in Touch</h1>
+
+            <p>
+                Have a question or need assistance?
+                Our team is happy to help.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT INTRO -->
+    <section class="contact-intro">
+
+        <p class="section-label">CONTACT UNISON</p>
+
+        <h2>Let's Start a Conversation</h2>
+
+        <p>
+            Whether you have a question about our rooms,
+            services or reservations, feel free to contact us.
+            We look forward to hearing from you.
+        </p>
+
+    </section>
+
+
+    <!-- CONTACT INFORMATION AND FORM -->
+    <section class="contact-section">
+
+        <div class="contact-container">
+
+            <!-- CONTACT INFORMATION -->
+            <div class="contact-info">
+
+                <p class="section-label">OUR CONTACT DETAILS</p>
+
+                <h2>We're Here for You</h2>
+
+                <p class="contact-info-description">
+                    Reach out to us through any of the following
+                    contact details.
+                </p>
+
+
+                <div class="contact-info-item">
+
+                    <div class="contact-icon">✉</div>
+
+                    <div>
+                        <h3>Email Address</h3>
+                        <p>info@lumastay.com</p>
+                    </div>
+
+                </div>
+
+
+                <div class="contact-info-item">
+
+                    <div class="contact-icon">☎</div>
+
+                    <div>
+                        <h3>Phone Number</h3>
+                        <p>+251 900 000 000</p>
+                    </div>
+
+                </div>
+
+
+                <div class="contact-info-item">
+
+                    <div class="contact-icon">⌖</div>
+
+                    <div>
+                        <h3>Our Location</h3>
+                        <p>Ethiopia</p>
+                        <small>Hotel address to be added</small>
+                    </div>
+
+                </div>
+
+
+                <div class="contact-info-item">
+
+                    <div class="contact-icon">◷</div>
+
+                    <div>
+                        <h3>Working Hours</h3>
+                        <p>Monday – Sunday</p>
+                        <small>Available 24 hours for guest assistance</small>
+                    </div>
+
+                </div>
+
+
+                <div class="contact-social">
+
+                    <h3>Connect With Us</h3>
+
+                    <p>Follow us for updates and special offers.</p>
+
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram">IG</a>
+                        <a href="#" aria-label="Facebook">FB</a>
+                        <a href="#" aria-label="Telegram">TG</a>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- CONTACT FORM -->
+            <div class="contact-form-wrapper">
+
+                <div class="contact-form-heading">
+
+                    <p class="section-label">SEND US A MESSAGE</p>
+
+                    <h2>How Can We Help?</h2>
+
+                    <p>
+                        Complete the form below and leave us
+                        a message.
+                    </p>
+
+                </div>
+
+
+                <form id="contactForm">
+
+                    <div class="form-group">
+
+                        <label for="contactName">Full Name</label>
+
+                        <input
+                            type="text"
+                            id="contactName"
+                            placeholder="Enter your full name"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="contactEmail">Email Address</label>
+
+                        <input
+                            type="email"
+                            id="contactEmail"
+                            placeholder="example@email.com"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="contactSubject">Subject</label>
+
+                        <input
+                            type="text"
+                            id="contactSubject"
+                            placeholder="What is your message about?"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="contactMessage">Your Message</label>
+
+                        <textarea
+                            id="contactMessage"
+                            rows="6"
+                            placeholder="Write your message here..."
+                            required
+                        ></textarea>
+
+                    </div>
+
+
+                    <button type="submit" class="contact-submit-btn">
+                        Send Message
+                    </button>
+
+                    <div id="contactSuccess" class="contact-success"></div>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- LOCATION SECTION -->
+    <section class="contact-location">
+
+        <div class="contact-location-heading">
+
+            <p class="section-label">FIND US</p>
+
+            <h2>Our Location</h2>
+
+            <p>
+                We look forward to welcoming you to LumaStay Hotel.
+            </p>
+
+        </div>
+
+
+        <div class="location-placeholder">
+
+            <div class="location-placeholder-content">
+
+                <span class="location-symbol">⌖</span>
+
+                <h3>Unison Hotel</h3>
+
+                <p>Ethiopia</p>
+
+                <small>
+                    The exact hotel address and map location
+                    can be added later.
+                </small>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FINAL CTA -->
+    <section class="contact-cta">
+
+        <div class="contact-cta-content">
+
+            <p class="section-label">READY FOR A RELAXING STAY?</p>
+
+            <h2>We Can't Wait to Welcome You</h2>
+
+            <p>
+                Discover comfort, thoughtful service and
+                a memorable hotel experience.
+            </p>
+
+            <a href="booking.html" class="primary-btn">
+                Book Your Stay
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <div class="footer-about">
+
+                <a href="index.html" class="footer-logo">
+                    Uni<span>Son</span>
+                </a>
+
+                <p>
+                    Experience comfort, elegance and exceptional
+                    hospitality at LumaStay Hotel.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <a href="index.html">Home</a>
+                <a href="rooms.html">Our Rooms</a>
+                <a href="services.html">Services</a>
+                <a href="about.html">About Us</a>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>Contact</h3>
+
+                <p>Email: info@lumastay.com</p>
+                <p>Phone: +251 900 000 000</p>
+                <p>Location: Ethiopia</p>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © <span id="currentYear"></span>
+                UniSon Hotel. All rights reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>

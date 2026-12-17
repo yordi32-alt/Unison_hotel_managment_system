@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book a Stay | LumaStay Hotel</title>
+
+
+<link rel="stylesheet" href="css/style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+<script src="js/script.js" defer></script>
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header class="header">     <nav class="navbar">  
+  <a href="booking.html" class="logo">
+    <img src="image/unison-logo.png" alt="Unison Hotel Logo">
+</a>
+
+   <ul class="nav-links" id="navLinks">
+
+                <li><a href="index.html" >Home</a></li>
+                <li><a href="rooms.html" >Rooms</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="login.html" class="login-link">Login</a></li>
+            </ul>
+
+            <div class="nav-buttons">
+
+                <a href="booking.html" class="nav-book-btn active">
+                    Book a Stay
+                </a>
+
+            </div>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">
+                ☰
+            </button>
+
+        </nav>
+
+</nav>
+
+
+</header>
+
+<!-- PAGE HERO -->
+<section class="booking-hero">     <div class="booking-hero-content">      
+  <p class="section-label">YOUR STAY BEGINS HERE</p>         
+  <h1>Make a Reservation\</h1>         
+  <p>Complete your details and prepare for a relaxing stay.</p>     
+</div> 
+</section>
+
+<!-- BOOKING SECTION -->
+
+<section class="booking-section">
+
+<div class="booking-container">
+
+    <!-- BOOKING FORM -->
+    <div class="booking-form-wrapper">
+
+        <div class="booking-heading">
+            <p class="section-label">RESERVATION DETAILS</p>
+            <h2>Book Your Room</h2>
+            <p>Please provide the information below to continue.</p>
+        </div>
+
+        <form id="bookingForm">
+
+            <h3 class="form-section-title">01. Choose Your Room</h3>
+
+            <div class="form-group">
+                <label for="bookingRoom">Room Type</label>
+
+                <select id="bookingRoom" required>
+                    <option value="">Select a room</option>
+                    <option value="standard">Standard Room</option>
+                    <option value="deluxe">Deluxe Room</option>
+                    <option value="suite">Luxury Suite</option>
+                    <option value="family">Family Room</option>
+                    <option value="executive">Executive Room</option>
+                    <option value="presidential">Presidential Suite</option>
+                </select>
+            </div>
+
+            <h3 class="form-section-title">02. Guest Information</h3>
+
+            <div class="form-row">
+
+                <div class="form-group">
+                    <label for="guestName">Full Name</label>
+                    <input type="text" id="guestName"
+                           placeholder="Enter your full name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="guestEmail">Email Address</label>
+                    <input type="email" id="guestEmail"
+                           placeholder="example@email.com" required>
+                </div>
+
+            </div>
+
+            <div class="form-row">
+
+                <div class="form-group">
+                    <label for="guestPhone">Phone Number</label>
+                    <input type="tel" id="guestPhone"
+                           placeholder="Enter your phone number" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="guestCount">Number of Guests</label>
+                    <select id="guestCount" required>
+                        <option value="1">1 Guest</option>
+                        <option value="2" selected>2 Guests</option>
+                        <option value="3">3 Guests</option>
+                        <option value="4">4 Guests</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <h3 class="form-section-title">03. Stay Information</h3>
+
+            <div class="form-row">
+
+                <div class="form-group">
+                    <label for="bookingCheckIn">Check-in Date</label>
+                    <input type="date" id="bookingCheckIn" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="bookingCheckOut">Check-out Date</label>
+                    <input type="date" id="bookingCheckOut" required>
+                </div>
+
+            </div>
+
+            <!-- PRICE SUMMARY -->
+            <div class="booking-price-summary">
+
+                <h3>Booking Summary</h3>
+
+                <div class="summary-row">
+                    <span>Selected Room</span>
+                    <strong id="summaryRoom">Not selected</strong>
+                </div>
+
+                <div class="summary-row">
+                    <span>Number of Nights</span>
+                    <strong id="summaryNights">0</strong>
+                </div>
+
+                <div class="summary-row">
+                    <span>Price Per Night</span>
+                    <strong id="summaryPrice">$0</strong>
+                </div>
+
+                <div class="summary-total">
+                    <span>Estimated Total</span>
+                    <strong id="summaryTotal">$0</strong>
+                </div>
+
+                <p class="price-note">
+                    Prices are illustrative and shown in USD.
+                </p>
+
+            </div>
+
+            <button type="submit" class="booking-submit-btn">
+                Confirm Reservation
+            </button>
+
+            <p class="booking-note">
+                This is a demonstration booking. No payment will be collected.
+            </p>
+
+            <div id="bookingMessage" class="booking-message"></div>
+
+        </form>
+
+    </div>
+
+    <!-- BOOKING SIDE INFORMATION -->
+    <aside class="booking-side">
+
+        <div class="booking-side-image">
+            <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=900&q=85"
+                 alt="Luxury hotel room">
+        </div>
+
+        <div class="booking-side-content">
+
+            <p class="section-label">A COMFORTABLE EXPERIENCE</p>
+
+            <h2>Stay Somewhere Special</h2>
+
+            <p>
+                At UNISON, every detail is designed to make your
+                stay comfortable, peaceful and memorable.
+            </p>
+
+            <div class="booking-benefit">
+                <span>✓</span>
+                <p>Comfortable and elegant rooms</p>
+            </div>
+
+            <div class="booking-benefit">
+                <span>✓</span>
+                <p>Friendly guest services</p>
+            </div>
+
+            <div class="booking-benefit">
+                <span>✓</span>
+                <p>Relaxing atmosphere</p>
+            </div>
+
+            <div class="booking-benefit">
+                <span>✓</span>
+                <p>Easy reservation process</p>
+            </div>
+
+        </div>
+
+    </aside>
+
+</div>
+
+
+</section>
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+
+<div class="footer-container">
+
+    <div class="footer-about">
+        <a href="index.html" class="footer-logo">UNI<span>SON</span></a>
+
+        <p>
+            Experience comfort, elegance and exceptional hospitality
+            at UNISON Hotel.
+        </p>
+    </div>
+
+    <div class="footer-links">
+        <h3>Quick Links</h3>
+        <a href="index.html">Home</a>
+        <a href="rooms.html">Our Rooms</a>
+        <a href="services.html">Services</a>
+        <a href="about.html">About Us</a>
+    </div>
+
+    <div class="footer-links">
+        <h3>Contact</h3>
+        <p>Email: info@lumastay.com</p>
+        <p>Phone: +251 900 000 000</p>
+        <p>Location: Ethiopia</p>
+    </div>
+
+</div>
+
+<div class="footer-bottom">
+    <p>© <span id="currentYear"></span> Unison Hotel. All rights reserved.</p>
+</div>
+
+
+</footer>
+
+</body>
+</html>
